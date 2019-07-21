@@ -43,21 +43,22 @@ You can multiple lines to set the fsm-config.
 let fsm = {
     events | transitions:[{
         name: "eventName"
-        arrowHead?: "value"
-        arrowTail?: "value",
-        dir?: "value",
-        style?: "value",
-        color?: "value",
-        fontcolor?: "value",
-        dot?: {color: "red", edgetooltip: "haha"}
+        arrowHead?: string
+        arrowTail?: string,
+        dir?: string,
+        style?: string,
+        color?: string,
+        fontcolor?: string,
+        dot?: {color: "red", edgetooltip: "haha", ...}
     }],
     states: [{
         name: "stateName",
-        shape?: "value",
-        style?: "value",
-        color?: "value",
-        fontcolor?: "value",
-        dot?: {width: 2, margin: 0.2}
+        shape?: string,
+        style?: string,
+        color?: string,
+        fontcolor?: string,
+        comments: string | string[]   // each item of array is a row
+        dot?: {width: 2, margin: 0.2, ...}
     }]
 }
 ```
