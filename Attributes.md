@@ -26,12 +26,12 @@ fsm-config : {
     "graphDot": "" | {rankdir="TB"...}, // the dot style attributes of the graph
 }
 ```
-Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html  
-Style of node:  https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
+Shapes of nodes:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html  
+Styles of nodes:  https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 
-Shape of arrow (head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html  
-Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
-Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
+Shapes of arrows (head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html  
+Styles of arrows: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
+Directions of arrows: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
 Note that the format of the `// fsm-config:{"key":"value"}` should follow standard JSON (**double quotes**, not single)  
 
