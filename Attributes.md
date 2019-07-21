@@ -26,12 +26,12 @@ fsm-config : {
     graphDot: "" | {rankdir="TB"...}, // the dot style attributes of the graph
 }
 ```
-Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html
-Style of node:  https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style
+Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html  
+Style of node:  https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 
-Shape of arrow(head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html
-Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style
-Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType
+Shape of arrow(head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html  
+Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
+Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
 
 
