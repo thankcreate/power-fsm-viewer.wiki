@@ -57,7 +57,7 @@ let fsm = {
         style?: string,
         color?: string,
         fontcolor?: string,
-        comments: string | string[]   // each item of array is a row
+        comments?: string | string[]   // each item of array is a row
         dot?: {width: 2, margin: 0.2, ...}
     }]
 }
