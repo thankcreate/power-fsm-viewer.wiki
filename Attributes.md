@@ -6,15 +6,15 @@ Node/Edge scoped attributes defined in the FSM declaration as an object propery 
 ```
 fsm-config : {
     rankdir: "TB" | "LR" | ...        // direction of graph layout   
-    nodeShape: "rect" | ...,          // general node shape. rect, oval, diamond, etc
-    nodeStyle: "rounded" | ...,       // general node style
-    arrowHead: "normal" | ...,        // arrow head shape
-    arrowTail: "normal" | ...,        // arror tail shape
-    dir:"forward" | ...,              // the direction of events edge arrow
-    arrowStyle: "solid" | ...,        // arrow style of events 
-    initialShape: "oval" | ...,       // initial node shape
+    nodeShape: "rect" | ...,          // general node shape: rect, oval, diamond, etc
+    nodeStyle: "rounded" | ...,       // general node style: sold, dotted, bold, etc
+    arrowHead: "normal" | ...,        // arrow head shape: normal, box, dot, etc
+    arrowTail: "normal" | ...,        // arror tail shape: normal, box, dot, etc
+    dir:"forward" | ...,              // the direction of edges: forward, both, etc
+    arrowStyle: "solid" | ...,        // arrow style of edges: sold, dotted, bold, etc
+    initialShape: "oval" | ...,       // initial node shape 
     finalShape: "oval" | ...,         // final node shape
-    maxRowLetters: 20,                // comments max row letters
+    maxRowLetters: 20,                // max letters of a comment row in node
     weight: 1,                        // 0-1 weight ++ => edge straighter ++
     font: "Arial" | ...,               
     fontSize: 12,
@@ -29,10 +29,16 @@ fsm-config : {
 Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html  
 Style of node:  https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 
-Shape of arrow(head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html  
+Shape of arrow (head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.html  
 Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
-
+All attributes of Graphviz: https://graphviz.gitlab.io/_pages/doc/info/attrs.html  
+Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON(double quotes, not single)
 
 # Node/Edge scope
+```
+let fsm = {
+    events:[{name:'event'}]
+}
+```
