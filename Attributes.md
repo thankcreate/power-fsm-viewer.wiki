@@ -5,25 +5,25 @@ Customized attributes have two scopes:
 # File scope:
 ```
 fsm-config : {
-    rankdir: "TB" | "LR" | ...        // direction of graph layout: TB, BT, LR, RL   
-    nodeShape: "rect" | ...,          // general node shape: rect, oval, diamond, etc
-    nodeStyle: "rounded" | ...,       // general node style: sold, dotted, bold, etc
-    arrowHead: "normal" | ...,        // arrow head shape: normal, box, dot, etc
-    arrowTail: "normal" | ...,        // arror tail shape: normal, box, dot, etc
-    dir:"forward" | ...,              // the direction of edges: forward, both, etc
-    arrowStyle: "solid" | ...,        // arrow style of edges: sold, dotted, bold, etc
-    initialShape: "oval" | ...,       // initial node shape 
-    finalShape: "oval" | ...,         // final node shape
-    maxRowLetters: 20,                // max letters of a comment row in node
-    weight: 1,                        // 0-1 weight ++ => edge straighter ++
-    font: "Arial" | ...,               
-    fontSize: 12,
-    color: "whitesmoke" | ...,        
-    fontColor: "whitesmoke" | ...,
-    bgColor: "transparent",           // bgColor of the whole graph canvas
-    nodeDot: "" | {color="red"...},   // the dot style attributes of nodes
-    edgeDot: "" | {color="red"...},   // the dot style attributes of edges
-    graphDot: "" | {rankdir="TB"...}, // the dot style attributes of the graph
+    "rankdir": "TB" | "LR" | ...        // direction of graph layout: TB, BT, LR, RL   
+    "nodeShape": "rect" | ...,          // general node shape: rect, oval, diamond, etc
+    "nodeStyle": "rounded" | ...,       // general node style: sold, dotted, bold, etc
+    "arrowHead": "normal" | ...,        // arrow head shape: normal, box, dot, etc
+    "arrowTail": "normal" | ...,        // arror tail shape: normal, box, dot, etc
+    "dir:"forward" | ...,              // the direction of edges: forward, both, etc
+    "arrowStyle": "solid" | ...,        // arrow style of edges: sold, dotted, bold, etc
+    "initialShape": "oval" | ...,       // initial node shape 
+    "finalShape": "oval" | ...,         // final node shape
+    "maxRowLetters": 20,                // max letters of a comment row in node
+    "weight": 1,                        // 0-1 weight ++ => edge straighter ++
+    "font": "Arial" | ...,               
+    "fontSize": 12,
+    "color": "whitesmoke" | ...,        
+    "fontColor": "whitesmoke" | ...,
+    "bgColor": "transparent",           // bgColor of the whole graph canvas
+    "nodeDot": "" | {color="red"...},   // the dot style attributes of nodes
+    "edgeDot": "" | {color="red"...},   // the dot style attributes of edges
+    "graphDot": "" | {rankdir="TB"...}, // the dot style attributes of the graph
 }
 ```
 Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html  
@@ -33,7 +33,7 @@ Shape of arrow (head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.ht
 Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
-Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON (double quotes, not single)  
+Note that the format of the `// fsm-config:{"key":"value"}` should follow standard JSON (**double quotes**, not single)  
 
 You can use multiple lines to set the fsm-config.
 
