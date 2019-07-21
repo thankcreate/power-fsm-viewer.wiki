@@ -43,9 +43,24 @@ You can multiple lines to set the fsm-config.
 # Node/Edge scope
 ```
 let fsm = {
-    events:[{
-        name:'event'
-        
-    }]
+    events | transitions:[{
+        name: "eventName"
+        arrowHead?: "value"
+        arrowTail?: "value",
+        dir?: "value",
+        style?: "value",
+        color?: "value",
+        fontcolor?: "value",
+        dot?: {color: "red", edgetooltip: "haha"}
+    }],
+    states: [
+        name: "stateName",
+        shape?: "value",
+        style?: "value",
+        color?: "value",
+        fontcolor?: "value",
+        dot?: {width: 2, margin: 0.2}
+    ]
 }
 ```
+
