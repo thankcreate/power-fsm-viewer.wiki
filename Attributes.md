@@ -1,5 +1,5 @@
 Customized attributes have two scopes:  
-File scoped attributes are defined by the `// fsm-config: {}`
+File scoped attributes are defined by the `// fsm-config: {}`  
 Node/Edge scoped attributes are defined in the FSM declaration as object properties like {name: 'aEvent', color: 'red'}
 
 # File scope:
