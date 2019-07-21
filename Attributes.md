@@ -34,11 +34,18 @@ Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style
 Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
 All attributes of Graphviz: https://graphviz.gitlab.io/_pages/doc/info/attrs.html  
-Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON(double quotes, not single)
+
+Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON(double quotes, not single)  
+
+You can multiple lines to set the fsm-config.
+
 
 # Node/Edge scope
 ```
 let fsm = {
-    events:[{name:'event'}]
+    events:[{
+        name:'event'
+        
+    }]
 }
 ```
