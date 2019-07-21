@@ -35,7 +35,7 @@ Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirT
 
 Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON (double quotes, not single)  
 
-You can multiple lines to set the fsm-config.
+You can use multiple lines to set the fsm-config.
 
 
 # Node/Edge scope
