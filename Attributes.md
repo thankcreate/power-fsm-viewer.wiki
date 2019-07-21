@@ -1,6 +1,8 @@
 Attributes have two scopes:  
 File scoped attributes defined by the `// fsm-config: {}`
 Node/Edge scoped attributes defined in the FSM declaration as an object propery like {name: 'aEvent', color: 'red'}
+
+
 ```
 fsm-config : {
     rankdir: "TB" | "LR" | ...        // direction of graph layout   
