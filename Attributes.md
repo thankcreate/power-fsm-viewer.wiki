@@ -5,7 +5,7 @@ Node/Edge scoped attributes defined in the FSM declaration as an object propery 
 # File scope:
 ```
 fsm-config : {
-    rankdir: "TB" | "LR" | ...        // direction of graph layout   
+    rankdir: "TB" | "LR" | ...        // direction of graph layout: TB, BT, LR, RL   
     nodeShape: "rect" | ...,          // general node shape: rect, oval, diamond, etc
     nodeStyle: "rounded" | ...,       // general node style: sold, dotted, bold, etc
     arrowHead: "normal" | ...,        // arrow head shape: normal, box, dot, etc
@@ -33,9 +33,7 @@ Shape of arrow (head/tail): https://graphviz.gitlab.io/_pages/doc/info/arrows.ht
 Style of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:style  
 Direction of arrow: https://graphviz.gitlab.io/_pages/doc/info/attrs.html#k:dirType  
 
-All attributes of Graphviz: https://graphviz.gitlab.io/_pages/doc/info/attrs.html  
-
-Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON(double quotes, not single)  
+Note that the format of the `// fsm-config:{key:"value"}` should follow standard JSON (double quotes, not single)  
 
 You can multiple lines to set the fsm-config.
 
@@ -53,14 +51,19 @@ let fsm = {
         fontcolor?: "value",
         dot?: {color: "red", edgetooltip: "haha"}
     }],
-    states: [
+    states: [{
         name: "stateName",
         shape?: "value",
         style?: "value",
         color?: "value",
         fontcolor?: "value",
         dot?: {width: 2, margin: 0.2}
-    ]
+    }]
 }
 ```
+the dot property is just a more advanced way to assign standard Graphviz attributes to the node.  
+[name:'aState', dot: {color: "red"}]  
+[name:'aState', color: "red"}]  
+The above two ways of describing color has the same effect.
 
+All attributes of Graphviz can be found here: https://graphviz.gitlab.io/_pages/doc/info/attrs.html  
