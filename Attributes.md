@@ -65,5 +65,6 @@ the dot property is just a more advanced way to assign standard Graphviz attribu
 [name:'aState', dot: {color: "red"}]  
 [name:'aState', color: "red"}]  
 The above two ways of describing color has the same effect.
+```
 
 All attributes of Graphviz can be found here: https://graphviz.gitlab.io/_pages/doc/info/attrs.html  
