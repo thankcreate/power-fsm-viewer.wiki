@@ -15,15 +15,15 @@ fsm-config : {
     initialShape: "oval" | ...,       // initial node shape
     finalShape: "oval" | ...,         // final node shape
     maxRowLetters: 20,                // comments max row letters
-    weight: 1,                        // 0-1 weight ++ => edge shorter ++, straighter ++, vertical ++
+    weight: 1,                        // 0-1 weight ++ => edge straighter ++
     font: "Arial" | ...,               
     fontSize: 12,
     color: "whitesmoke" | ...,        
     fontColor: "whitesmoke" | ...,
-    bgColor: "transparent",
-    nodeDot: "" | {color="red"...},    // the dot style attribute of nodes, support all attributes of Graphviz
-    edgeDot: "" | {color="red"...},    // the dot style attribute of edges, support all attributes of Graphviz
-    graphDot: "" | {rankdir="TB"...},  // the dot style attribute of the graph, support all attributes of Graphviz
+    bgColor: "transparent",           // bgColor of the whole graph canvas
+    nodeDot: "" | {color="red"...},   // the dot style attributes of nodes
+    edgeDot: "" | {color="red"...},   // the dot style attributes of edges
+    graphDot: "" | {rankdir="TB"...}, // the dot style attributes of the graph
 }
 ```
 Shape of node:  https://graphviz.gitlab.io/_pages/doc/info/shapes.html
